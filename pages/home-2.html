@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/images/logo-sunglasses.png">
+  <title>Lunara | Home 2</title>
+  <meta name="description" content="Lunara Home 2: an animated, modern take on premium sunglasses, belts, caps and watches.">
+
+  <!-- Apply saved theme and direction before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('lunara-theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('lunara-dir') === 'rtl') {
+          document.documentElement.setAttribute('dir', 'rtl');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Page loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+    <span>Lunara</span>
+  </div>
+
+  <!-- Top scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="Lunara home">
+        <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+        <span>Lunara</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="has-dropdown">
+            <a href="index.html" class="active">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home 1</a></li>
+              <li><a href="home-2.html">Home 2</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="services.html">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="services.html#sunglasses">Sunglasses</a></li>
+              <li><a href="services.html#belts">Belts</a></li>
+              <li><a href="services.html#caps">Caps</a></li>
+              <li><a href="services.html#watches">Watches</a></li>
+              <li><a href="services.html">All Products</a></li>
+            </ul>
+          </li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a class="nav-mobile-link" href="wishlist.html"><i class="fa-regular fa-heart" aria-hidden="true"></i> Wish list <span class="badge" data-wish-count>0</span></a>
+          <a class="nav-mobile-link" href="cart.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Bag <span class="badge" data-cart-count>0</span></a>
+          <a href="services.html#sunglasses" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-btn" type="button" data-action="dir" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><span class="hi"><i class="fa-regular fa-heart" aria-hidden="true"></i></span><span class="badge" data-wish-count>0</span></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-cart-count>0</span></a>
+        <a href="services.html" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        <button class="menu-toggle icon-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="h2-page">
+
+    <!-- ============ HERO (framed card with moving photo columns) ============ -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="hero-card">
+        <div class="hero-top">
+          <p class="eyebrow" data-aos="fade-up">Fashion Accessories</p>
+          <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">Elevate <span class="accent">Your Style</span></h1>
+          <p class="hero-text" data-aos="fade-up" data-aos-delay="200">Premium sunglasses, belts, caps and watches, made to be worn every day.</p>
+        </div>
+
+        <div class="hero-gallery" data-aos="fade-up" data-aos-delay="150">
+          <div class="hero-row">
+            <figure><img src="../assets/images/lunara-01.webp" alt="Black acetate sunglasses with gold temple detail"></figure>
+            <figure><img src="../assets/images/lunara-04.webp" alt="Woman in black cat-eye sunglasses and gold earrings"></figure>
+            <figure><img src="../assets/images/lunara-02.webp" alt="Tan leather belt with gold buckle"></figure>
+            <figure><img src="../assets/images/lunara-web.webp" alt="Gold-tone watch with black dial"></figure>
+            <figure aria-hidden="true"><img src="../assets/images/lunara-01.webp" alt=""></figure>
+            <figure aria-hidden="true"><img src="../assets/images/lunara-04.webp" alt=""></figure>
+            <figure aria-hidden="true"><img src="../assets/images/lunara-02.webp" alt=""></figure>
+            <figure aria-hidden="true"><img src="../assets/images/lunara-web.webp" alt=""></figure>
+          </div>
+        </div>
+
+        <div class="hero-foot">
+          <div class="hero-proof">
+            <div class="avatars" aria-hidden="true">
+              <img src="../assets/images/lunara-05.webp" alt="">
+              <img src="../assets/images/lunara-06.webp" alt="">
+              <img src="../assets/images/lunara-07.webp" alt="">
+            </div>
+            <div>
+              <strong>12K+ Happy Customers</strong>
+              <span>Trusted by style lovers</span>
+            </div>
+          </div>
+
+          <a href="#h2-reel" class="hero-more"><span>Explore More</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+
+          <div class="hero-badge" aria-hidden="true">
+            <svg viewBox="0 0 120 120" focusable="false">
+              <defs><path id="heroRing" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+              <text><textPath href="#heroRing" textLength="286" lengthAdjust="spacing">PREMIUM QUALITY · STYLE BEYOND LIMITS ·</textPath></text>
+            </svg>
+            <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 REEL: pinned horizontal product reel ============ -->
+    <section class="h2-reel" id="h2-reel" aria-labelledby="reelTitle">
+      <div class="h2-reel-pin">
+        <div class="h2-reel-head container">
+          <div>
+            <p class="label">The Reel</p>
+            <h2 id="reelTitle" class="section-title">Five pieces, one story</h2>
+          </div>
+          <p class="h2-reel-count" aria-hidden="true"><span id="reelNow">01</span> / 05</p>
+        </div>
+
+        <div class="h2-reel-track">
+          <article class="h2-card">
+            <div class="h2-card-img"><img src="../assets/images/lunara-09.webp" alt="Black acetate sunglasses" loading="lazy"></div>
+            <div class="h2-card-info"><span class="tag">Bestseller</span><h3>Black Acetate Sunglasses</h3><p><span class="price">$89</span><button class="add-btn" type="button" aria-label="Add Black Acetate Sunglasses to bag"><i class="fa-solid fa-bag-shopping"></i></button></p></div>
+          </article>
+          <article class="h2-card">
+            <div class="h2-card-img"><img src="../assets/images/lunara-18.webp" alt="Tan leather belt with gold buckle" loading="lazy"></div>
+            <div class="h2-card-info"><span class="tag">Belts</span><h3>Classic Leather Belt</h3><p><span class="price">$45</span><button class="add-btn" type="button" aria-label="Add Classic Leather Belt to bag"><i class="fa-solid fa-bag-shopping"></i></button></p></div>
+          </article>
+          <article class="h2-card">
+            <div class="h2-card-img"><img src="../assets/images/lunara-19.webp" alt="Woman in a black cap" loading="lazy"></div>
+            <div class="h2-card-info"><span class="tag">New</span><h3>Everyday Cap</h3><p><span class="price">$28</span><button class="add-btn" type="button" aria-label="Add Everyday Cap to bag"><i class="fa-solid fa-bag-shopping"></i></button></p></div>
+          </article>
+          <article class="h2-card">
+            <div class="h2-card-img"><img src="../assets/images/lunara-07.webp" alt="Gold-tone watch on a wrist" loading="lazy"></div>
+            <div class="h2-card-info"><span class="tag">Watches</span><h3>Gold Dial Watch</h3><p><span class="price">$159</span><button class="add-btn" type="button" aria-label="Add Gold Dial Watch to bag"><i class="fa-solid fa-bag-shopping"></i></button></p></div>
+          </article>
+          <article class="h2-card">
+            <div class="h2-card-img"><img src="../assets/images/about-gold-watch.webp" alt="Ambassador 1959 watch with rose-gold case" loading="lazy"></div>
+            <div class="h2-card-info"><span class="tag">Edition</span><h3>Ambassador 1959</h3><p><span class="price">Limited</span><a class="link-arrow" href="services.html#watches">View <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p></div>
+          </article>
+        </div>
+
+        <div class="h2-reel-bar" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ============ 04 LENS STUDY: drag to compare natural and tinted ============ -->
+    <section class="section h2-lens" id="h2-lens" aria-labelledby="lensTitle">
+      <div class="container h2-lens-grid">
+        <div class="h2-lens-copy" data-aos="fade-right">
+          <p class="label">Lens Study</p>
+          <h2 id="lensTitle" class="section-title">See it <em>through</em> the lens</h2>
+          <p class="muted">Drag the divider to compare the natural view with a tinted lens. Pick a shade and watch the light change.</p>
+          <div class="h2-swatches" role="group" aria-label="Lens tint">
+            <button type="button" class="h2-swatch is-on" data-tint="#C9A46A" style="--c:#C9A46A" aria-pressed="true"><span></span>Amber</button>
+            <button type="button" class="h2-swatch" data-tint="#5B6B7A" style="--c:#5B6B7A" aria-pressed="false"><span></span>Slate</button>
+            <button type="button" class="h2-swatch" data-tint="#2F5D50" style="--c:#2F5D50" aria-pressed="false"><span></span>Forest</button>
+            <button type="button" class="h2-swatch" data-tint="#A8566A" style="--c:#A8566A" aria-pressed="false"><span></span>Rose</button>
+          </div>
+        </div>
+
+        <div class="h2-compare" id="h2Compare" tabindex="0" role="slider" aria-label="Compare natural and tinted lens" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="--pos:50%;--tint:#C9A46A">
+          <div class="h2-cmp-base">
+            <img src="../assets/images/lunara-31.webp" alt="Woman in round sunglasses with a tinted lens" loading="lazy">
+            <span class="h2-cmp-tint" aria-hidden="true"></span>
+          </div>
+          <div class="h2-cmp-top" aria-hidden="true">
+            <img src="../assets/images/lunara-31.webp" alt="">
+          </div>
+          <span class="h2-cmp-handle" aria-hidden="true"><i class="fa-solid fa-arrows-left-right"></i></span>
+          <span class="h2-cmp-lbl h2-cmp-l" aria-hidden="true">Natural</span>
+          <span class="h2-cmp-lbl h2-cmp-r" aria-hidden="true">Tinted</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 BENTO: spotlight tiles that tilt toward the cursor ============ -->
+    <section class="section h2-bento" aria-labelledby="bentoTitle">
+      <div class="container">
+        <div class="h2-bento-head" data-aos="fade-up">
+          <div>
+            <p class="label">Shop by Mood</p>
+            <h2 id="bentoTitle" class="section-title">Find your mood</h2>
+          </div>
+          <p class="muted">Six moods, one standard. Each collection is built around how a day feels.</p>
+        </div>
+
+        <div class="h2-bento-grid">
+          <div class="h2-cell t-tall" data-aos="zoom-in"><a class="h2-tile" href="services.html#sunglasses">
+            <img src="../assets/images/lunara-05.webp" alt="Oversized black sunglasses" loading="lazy">
+            <span class="h2-tile-copy"><small>01</small><strong>Midnight</strong><em>Sunglasses that carry the night.</em></span>
+          </a></div>
+          <div class="h2-cell t-wide" data-aos="zoom-in" data-aos-delay="80"><a class="h2-tile" href="services.html#belts">
+            <img src="../assets/images/lunara-14.webp" alt="Leather bags on a grey background" loading="lazy">
+            <span class="h2-tile-copy"><small>02</small><strong>Statement</strong><em>Leather that speaks first.</em></span>
+          </a></div>
+          <div class="h2-cell" data-aos="zoom-in" data-aos-delay="160"><a class="h2-tile" href="services.html#caps">
+            <img src="../assets/images/lunara-13.webp" alt="Man in a black cap" loading="lazy">
+            <span class="h2-tile-copy"><small>03</small><strong>Everyday</strong></span>
+          </a></div>
+          <div class="h2-cell" data-aos="zoom-in" data-aos-delay="240"><a class="h2-tile" href="services.html#watches">
+            <img src="../assets/images/lunara-21.webp" alt="Watch on a wrist against red fabric" loading="lazy">
+            <span class="h2-tile-copy"><small>04</small><strong>Quiet Time</strong></span>
+          </a></div>
+          <div class="h2-cell t-wide" data-aos="zoom-in" data-aos-delay="320"><a class="h2-tile" href="services.html">
+            <img src="../assets/images/lunara-22.webp" alt="Man wearing sunglasses" loading="lazy">
+            <span class="h2-tile-copy"><small>05</small><strong>Golden Hour</strong><em>Warm amber for long afternoons.</em></span>
+          </a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 MANIFESTO: words light up as you read ============ -->
+    <section class="section h2-manifesto" aria-labelledby="manifestoLabel">
+      <div class="container h2-manifesto-grid">
+        <div class="h2-manifesto-copy">
+          <p class="label" id="manifestoLabel">Our Philosophy</p>
+          <p class="h2-manifesto-text" data-words>Light changes everything. We design every piece to hold its own under harsh noon sun, to soften in the evening, and to feel like it was made for you alone.</p>
+        </div>
+        <figure class="h2-manifesto-img" aria-hidden="true">
+          <img src="../assets/images/lunara-26.webp" alt="" loading="lazy">
+          <span class="h2-spin"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 07 TIMEPIECES: 3D flip cards ============ -->
+    <section class="section h2-watches" aria-labelledby="watchTitle">
+      <div class="container">
+        <div class="h2-bento-head" data-aos="fade-up">
+          <div>
+            <p class="label">The Timepiece Edit</p>
+            <h2 id="watchTitle" class="section-title">Time, reimagined</h2>
+          </div>
+          <p class="muted">Hover or tap a watch to see its details.</p>
+        </div>
+
+        <div class="h2-flips">
+          <div class="h2-flip" tabindex="0" role="button" aria-pressed="false" aria-label="Ambassador 1959, show details">
+            <div class="h2-flip-inner">
+              <div class="h2-face h2-front">
+                <img src="../assets/images/lunara-07.webp" alt="Ambassador 1959 watch with rose-gold case and white dial" loading="lazy">
+                <span class="h2-flip-name">Ambassador 1959</span>
+                <span class="h2-flip-hint"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Details</span>
+              </div>
+              <div class="h2-face h2-back">
+                <p class="label">Collection 01</p>
+                <h3>Ambassador 1959</h3>
+                <dl class="h2-specs"><div><dt>Case</dt><dd>Rose gold</dd></div><div><dt>Dial</dt><dd>White, textured</dd></div><div><dt>Strap</dt><dd>Brown leather</dd></div></dl>
+                <a class="btn btn-light btn-sm" href="services.html#watches">Shop now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="h2-flip" tabindex="0" role="button" aria-pressed="false" aria-label="Ambassador 1863, show details">
+            <div class="h2-flip-inner">
+              <div class="h2-face h2-front">
+                <img src="../assets/images/about-suit-watch.webp" alt="Ambassador 1863 watch with rose-gold case and black dial" loading="lazy">
+                <span class="h2-flip-name">Ambassador 1863</span>
+                <span class="h2-flip-hint"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Details</span>
+              </div>
+              <div class="h2-face h2-back">
+                <p class="label">Collection 02</p>
+                <h3>Ambassador 1863</h3>
+                <dl class="h2-specs"><div><dt>Case</dt><dd>Rose gold</dd></div><div><dt>Dial</dt><dd>Black sunburst</dd></div><div><dt>Strap</dt><dd>Black leather</dd></div></dl>
+                <a class="btn btn-light btn-sm" href="services.html#watches">Shop now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="h2-flip" tabindex="0" role="button" aria-pressed="false" aria-label="Ambassador 1921, show details">
+            <div class="h2-flip-inner">
+              <div class="h2-face h2-front">
+                <img src="../assets/images/lunara-21.webp" alt="Ambassador 1921 watch with polished steel case and silver dial" loading="lazy">
+                <span class="h2-flip-name">Ambassador 1921</span>
+                <span class="h2-flip-hint"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Details</span>
+              </div>
+              <div class="h2-face h2-back">
+                <p class="label">Collection 03</p>
+                <h3>Ambassador 1921</h3>
+                <dl class="h2-specs"><div><dt>Case</dt><dd>Polished steel</dd></div><div><dt>Dial</dt><dd>Silver, textured</dd></div><div><dt>Strap</dt><dd>Brown leather</dd></div></dl>
+                <a class="btn btn-light btn-sm" href="services.html#watches">Shop now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 NUMBERS: animated progress rings ============ -->
+    <section class="section h2-stats" aria-label="Lunara in numbers">
+      <div class="container h2-stats-grid">
+        <div class="h2-ring" data-value="100" data-count="12" data-suffix="K+">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="h2-track" cx="60" cy="60" r="54"/><circle class="h2-arc" cx="60" cy="60" r="54"/></svg>
+          <div class="h2-ring-num"><strong>0</strong></div>
+          <p>Happy customers</p>
+        </div>
+        <div class="h2-ring" data-value="98" data-count="98" data-suffix="%">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="h2-track" cx="60" cy="60" r="54"/><circle class="h2-arc" cx="60" cy="60" r="54"/></svg>
+          <div class="h2-ring-num"><strong>0</strong></div>
+          <p>Lens clarity</p>
+        </div>
+        <div class="h2-ring" data-value="96" data-count="96" data-suffix="%">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="h2-track" cx="60" cy="60" r="54"/><circle class="h2-arc" cx="60" cy="60" r="54"/></svg>
+          <div class="h2-ring-num"><strong>0</strong></div>
+          <p>Frame durability</p>
+        </div>
+        <div class="h2-ring" data-value="98" data-count="4.9" data-decimals="1" data-suffix="">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="h2-track" cx="60" cy="60" r="54"/><circle class="h2-arc" cx="60" cy="60" r="54"/></svg>
+          <div class="h2-ring-num"><strong>0</strong></div>
+          <p>Average rating</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 IRIS LOOKBOOK: pinned, each look opens like a lens ============ -->
+    <section class="h2-iris" id="h2-iris" aria-label="Lookbook">
+      <div class="h2-iris-pin">
+        <div class="h2-iris-stage">
+          <figure class="h2-panel" data-i="0"><img src="../assets/images/lunara-web (1).webp" alt="Woman in round sunglasses and a brown jacket" loading="lazy"></figure>
+          <figure class="h2-panel" data-i="1"><img src="../assets/images/lunara-web (2).webp" alt="Woman in black sunglasses with a chain bag" loading="lazy"></figure>
+          <figure class="h2-panel" data-i="2"><img src="../assets/images/lunara-web (3).webp" alt="Woman in a white suit" loading="lazy"></figure>
+          <figure class="h2-panel" data-i="3"><img src="../assets/images/lunara-web (4).webp" alt="Woman in a fur jacket" loading="lazy"></figure>
+        </div>
+        <div class="h2-iris-copy">
+          <p class="label">Lookbook</p>
+          <ol class="h2-looks">
+            <li class="is-on"><span class="h2-look-no">01</span><h3>Amber hour</h3><p>Warm tones and soft metal for long afternoons outdoors.</p></li>
+            <li><span class="h2-look-no">02</span><h3>Night street</h3><p>Sharp black frames over textured layers and leather.</p></li>
+            <li><span class="h2-look-no">03</span><h3>Clean light</h3><p>Crisp shapes that hold their own under midday sun.</p></li>
+            <li><span class="h2-look-no">04</span><h3>Soft gold</h3><p>A gold dial that adds polish to every detail of the day.</p></li>
+          </ol>
+          <div class="h2-iris-progress" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTIONS DECK (cards stack over each other as you scroll) ============ -->
+    <section class="deck" id="deck" aria-labelledby="deckTitle">
+      <div class="container deck-head">
+        <p class="label">The Collections</p>
+        <h2 id="deckTitle" class="section-title">Stacked for Every Day</h2>
+      </div>
+
+      <div class="container">
+        <article class="deck-card deck-light" style="--i:0">
+          <div class="deck-media"><img src="../assets/images/lunara-09.webp" alt="Black sunglasses" loading="lazy"></div>
+          <div class="deck-body">
+            <span class="deck-no" data-aos="fade-up">01</span>
+            <h3 data-aos="fade-up" data-aos-delay="90">Sunglasses</h3>
+            <p data-aos="fade-up" data-aos-delay="180">Lightweight acetate and metal frames, with lenses that block harmful rays.</p>
+            <a href="services.html#sunglasses" class="btn btn-dark" data-aos="fade-up" data-aos-delay="270">Shop sunglasses <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="deck-card deck-dark" style="--i:1">
+          <div class="deck-media"><img src="../assets/images/lunara-14.webp" alt="Leather bags" loading="lazy"></div>
+          <div class="deck-body">
+            <span class="deck-no" data-aos="fade-up">02</span>
+            <h3 data-aos="fade-up" data-aos-delay="90">Belts</h3>
+            <p data-aos="fade-up" data-aos-delay="180">Full-grain leather that softens with wear, finished with solid metal buckles.</p>
+            <a href="services.html#belts" class="btn btn-dark" data-aos="fade-up" data-aos-delay="270">Shop belts <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="deck-card deck-gold" style="--i:2">
+          <div class="deck-media"><img src="../assets/images/lunara-20.webp" alt="Woman in a black cap" loading="lazy"></div>
+          <div class="deck-body">
+            <span class="deck-no" data-aos="fade-up">03</span>
+            <h3 data-aos="fade-up" data-aos-delay="90">Caps</h3>
+            <p data-aos="fade-up" data-aos-delay="180">Soft cotton and easy shapes for an everyday look that works with anything.</p>
+            <a href="services.html#caps" class="btn btn-dark" data-aos="fade-up" data-aos-delay="270">Shop caps <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="deck-card deck-light" style="--i:3">
+          <div class="deck-media"><img src="../assets/images/lunara-07.webp" alt="Gold watch" loading="lazy"></div>
+          <div class="deck-body">
+            <span class="deck-no" data-aos="fade-up">04</span>
+            <h3 data-aos="fade-up" data-aos-delay="90">Watches</h3>
+            <p data-aos="fade-up" data-aos-delay="180">Time-only faces in gold and steel, built to sit comfortably all day.</p>
+            <a href="services.html#watches" class="btn btn-dark" data-aos="fade-up" data-aos-delay="270">Shop watches <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 10 VOICES + NEWSLETTER: carousel and subscribe ============ -->
+    <section class="section h2-voices" aria-labelledby="voicesTitle">
+      <div class="container h2-voices-grid">
+        <div class="h2-voices-head" data-aos="fade-up">
+          <p class="label">Voices</p>
+          <h2 id="voicesTitle" class="section-title">Worn, loved, <em>remembered</em></h2>
+        </div>
+
+        <div class="h2-quotes" aria-roledescription="carousel" aria-label="Customer reviews">
+          <blockquote class="h2-quote is-on">
+            <p>“The lenses look just as sharp in the rain as they do in the sun. I stopped reaching for anything else.”</p>
+            <footer><img src="../assets/images/lunara-05.webp" alt="" loading="lazy"><span><strong>Amara K.</strong> Style editor</span></footer>
+          </blockquote>
+          <blockquote class="h2-quote">
+            <p>“The belt has become the one piece everyone asks about. Solid buckle, soft leather, no fuss.”</p>
+            <footer><img src="../assets/images/lunara-06.webp" alt="" loading="lazy"><span><strong>Daniel O.</strong> Regular customer</span></footer>
+          </blockquote>
+          <blockquote class="h2-quote">
+            <p>“I bought the watch for a gift and kept one for myself. The gold dial catches light in the most beautiful way.”</p>
+            <footer><img src="../assets/images/lunara-07.webp" alt="" loading="lazy"><span><strong>Sofia R.</strong> Gift buyer</span></footer>
+          </blockquote>
+          <div class="h2-quote-nav">
+            <button type="button" class="h2-q-btn" data-dir="-1" aria-label="Previous review"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+            <div class="h2-q-dots" role="tablist" aria-label="Choose a review">
+              <button type="button" class="is-on" aria-label="Review 1"></button>
+              <button type="button" aria-label="Review 2"></button>
+              <button type="button" aria-label="Review 3"></button>
+            </div>
+            <button type="button" class="h2-q-btn" data-dir="1" aria-label="Next review"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div class="h2-news" data-aos="fade-up">
+          <div class="h2-news-copy">
+            <h3>Join the edit</h3>
+            <p>New arrivals and private drops, once a week. Nothing else.</p>
+          </div>
+          <form id="subscribeForm" class="subscribe-form h2-news-form" novalidate>
+            <label for="subEmail" class="sr-only">Email address</label>
+            <div class="field">
+              <input type="email" id="subEmail" name="email" placeholder="Enter your email address" autocomplete="email" aria-describedby="subError">
+              <button type="submit" class="btn btn-gold btn-sm">Subscribe</button>
+            </div>
+            <p class="form-error" id="subError" role="alert"></p>
+            <p class="form-success" id="subSuccess" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER (identical on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="Lunara home">
+            <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+            <span>Lunara</span>
+          </a>
+          <p class="tagline">Style Beyond Limits</p>
+          <p class="footer-blurb">Sunglasses, belts, caps and watches, chosen to work as hard as your day.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="services.html">Sunglasses</a></li>
+            <li><a href="services.html">Belts</a></li>
+            <li><a href="services.html">Caps</a></li>
+            <li><a href="services.html">Watches</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns &amp; Exchanges</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <p class="contact-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>123 Fashion Avenue, New York, NY 10001</span></p>
+          <p class="contact-item"><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+15551234567">+1 555 123 4567</a></p>
+          <p class="contact-item"><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@lunara.com">hello@lunara.com</a></p>
+        </div>
+
+        <div class="footer-col footer-cta">
+          <p class="footer-eyebrow">Visit or subscribe</p>
+          <h3>Find your edit in person.</h3>
+          <a href="contact.html" class="footer-cta-btn">Find a showroom <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Lunara. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span aria-hidden="true">|</span>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+        <div class="payments" aria-label="Accepted payments">
+          <i class="fa-brands fa-cc-visa"></i>
+          <i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i>
+          <i class="fa-brands fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (appears after the hero) -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============ SCRIPTS (load order matters) ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

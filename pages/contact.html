@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/images/logo-sunglasses.png">
+  <title>Lunara | Contact</title>
+  <meta name="description" content="Contact Lunara: call, email or visit our flagship. Send a message, check store hours and find us on the map.">
+
+  <!-- Apply saved theme and direction before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('lunara-theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('lunara-dir') === 'rtl') {
+          document.documentElement.setAttribute('dir', 'rtl');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="contact-page">
+
+  <!-- Page loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+    <span>Lunara</span>
+  </div>
+
+  <!-- Top scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="Lunara home">
+        <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+        <span>Lunara</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="has-dropdown">
+            <a href="index.html">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home 1</a></li>
+              <li><a href="home-2.html">Home 2</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="services.html">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="services.html#sunglasses">Sunglasses</a></li>
+              <li><a href="services.html#belts">Belts</a></li>
+              <li><a href="services.html#caps">Caps</a></li>
+              <li><a href="services.html#watches">Watches</a></li>
+              <li><a href="services.html">All Products</a></li>
+            </ul>
+          </li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a class="nav-mobile-link" href="wishlist.html"><i class="fa-regular fa-heart" aria-hidden="true"></i> Wish list <span class="badge" data-wish-count>0</span></a>
+          <a class="nav-mobile-link" href="cart.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Bag <span class="badge" data-cart-count>0</span></a>
+          <a href="services.html#sunglasses" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-btn" type="button" data-action="dir" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><span class="hi"><i class="fa-regular fa-heart" aria-hidden="true"></i></span><span class="badge" data-wish-count>0</span></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-cart-count>0</span></a>
+        <a href="services.html" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        <button class="menu-toggle icon-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 01 HERO: contact intro with floating service chips ============ -->
+    <section class="hero ct-hero" id="top" aria-label="Contact introduction">
+      <div class="hero-card ct-hero-card">
+        <div class="ct-hero-copy">
+          <p class="eyebrow" data-aos="fade-up">Contact</p>
+          <h1 class="ct-hero-title">
+            <span class="bp-mask"><span class="bp-line">Let's Talk</span></span>
+            <span class="bp-mask"><span class="bp-line accent">Style.</span></span>
+          </h1>
+          <p class="ct-hero-text" data-aos="fade-up" data-aos-delay="200">Questions about sizing, an order or a collaboration? Our team replies within one working day.</p>
+          <div class="ct-hero-actions" data-aos="fade-up" data-aos-delay="300">
+            <a href="#ct-form" class="btn btn-dark">Send a message <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+            <a href="#ct-map" class="btn btn-outline">Find our store</a>
+          </div>
+        </div>
+
+        <div class="ct-hero-visual" aria-hidden="true">
+          <div class="ct-hero-photo"><img src="../assets/images/lunara-23.webp" alt=""></div>
+          <span class="ct-chip ct-chip-a"><i class="fa-solid fa-clock"></i> Reply in 24 hours</span>
+          <span class="ct-chip ct-chip-b"><i class="fa-solid fa-rotate-left"></i> Free returns</span>
+          <span class="ct-chip ct-chip-c"><i class="fa-solid fa-gift"></i> Gift wrap on request</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 CHANNELS: four ways to reach us ============ -->
+    <section class="section ct-channels" aria-labelledby="chTitle">
+      <div class="container">
+        <header class="ct-head" data-aos="fade-up">
+          <p class="label">Ways to reach us</p>
+          <h2 class="section-title" id="chTitle">Pick the way<br>that suits you.</h2>
+        </header>
+
+        <div class="ct-channel-grid">
+          <a class="ct-card ct-tilt" href="tel:+15551234567">
+            <span class="ct-card-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+            <h3>Call the studio</h3>
+            <p>Talk to a stylist about fit, materials or a gift.</p>
+            <span class="ct-card-meta">+1 555 123 4567</span>
+          </a>
+          <a class="ct-card ct-tilt" href="mailto:hello@lunara.com">
+            <span class="ct-card-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+            <h3>Email us</h3>
+            <p>Best for order details, returns and collaboration ideas.</p>
+            <span class="ct-card-meta">hello@lunara.com</span>
+          </a>
+          <a class="ct-card ct-tilt" href="#ct-map">
+            <span class="ct-card-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+            <h3>Visit the flagship</h3>
+            <p>Try pieces on, meet the team and collect online orders.</p>
+            <span class="ct-card-meta">123 Fashion Avenue</span>
+          </a>
+          <button class="ct-card ct-tilt ct-card-btn" type="button" data-chat>
+            <span class="ct-card-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+            <h3>Live chat</h3>
+            <p>Quick answers on stock, sizing and delivery times.</p>
+            <span class="ct-card-meta">Weekdays 10 AM to 6 PM</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 SHOWROOMS: tabbed city cards with a sliding indicator ============ -->
+    <section class="section ct-rooms-sec" aria-labelledby="roomsTitle">
+      <div class="container">
+        <header class="ct-head" data-aos="fade-up">
+          <p class="label">Our showrooms</p>
+          <h2 class="section-title" id="roomsTitle">Three cities.<br>One standard.</h2>
+        </header>
+
+        <div class="ct-tabs" role="tablist" aria-label="Showroom cities" data-aos="fade-up" data-aos-delay="100">
+          <span class="ct-tab-ind" id="ctInd" aria-hidden="true"></span>
+          <button class="ct-tab" role="tab" id="tab-ny" aria-selected="true" aria-controls="panel-rooms" type="button" data-room="0">New York</button>
+          <button class="ct-tab" role="tab" id="tab-la" aria-selected="false" aria-controls="panel-rooms" tabindex="-1" type="button" data-room="1">Los Angeles</button>
+          <button class="ct-tab" role="tab" id="tab-ln" aria-selected="false" aria-controls="panel-rooms" tabindex="-1" type="button" data-room="2">London</button>
+        </div>
+
+        <div class="ct-room-panel" id="panel-rooms" role="tabpanel" aria-labelledby="tab-ny">
+          <div class="ct-room-photo"><img id="ctRoomImg" src="../assets/images/lunara-04.webp" alt="Shopper with a tan handbag in a bright store"></div>
+          <div class="ct-room-info">
+            <h3 id="ctRoomName">Flagship, Fashion Avenue</h3>
+            <p id="ctRoomAddr" class="ct-muted">123 Fashion Avenue, New York, NY 10001</p>
+            <dl>
+              <div><dt><i class="fa-solid fa-phone" aria-hidden="true"></i> Phone</dt><dd id="ctRoomPhone">+1 555 123 4567</dd></div>
+              <div><dt><i class="fa-solid fa-user-tie" aria-hidden="true"></i> Styling</dt><dd id="ctRoomNote">Walk-in styling, daily</dd></div>
+              <div><dt><i class="fa-solid fa-car" aria-hidden="true"></i> Parking</dt><dd id="ctRoomPark">Public garage, 2 min walk</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ 03 FORM: floating labels, live progress and validation ============ -->
+    <section class="section ct-form-sec" id="ct-form" aria-labelledby="formTitle">
+      <div class="container ct-form-grid">
+        <div class="ct-form-copy" data-aos="fade-right">
+          <p class="label">Send a message</p>
+          <h2 class="section-title" id="formTitle">Tell us what<br>you need.</h2>
+          <p class="ct-muted">Share a few details and we will get back to you by email. Fields marked as required help us answer faster.</p>
+
+          <ul class="ct-perks">
+            <li><i class="fa-solid fa-scissors" aria-hidden="true"></i> Personal styling advice</li>
+            <li><i class="fa-solid fa-box-open" aria-hidden="true"></i> Order and delivery help</li>
+            <li><i class="fa-solid fa-handshake" aria-hidden="true"></i> Wholesale and partnerships</li>
+          </ul>
+        </div>
+
+        <div class="ct-form-card" data-aos="fade-left">
+          <div class="ct-form-top">
+            <h3>Send us a message</h3>
+            <p class="ct-form-note"><span class="req">*</span> Required fields</p>
+          </div>
+
+          <div class="ct-progress" aria-hidden="true"><span id="ctProgress"></span></div>
+          <p class="ct-progress-text"><span id="ctDone">0</span> of 4 required fields complete</p>
+
+          <form id="ctForm" class="ct-form" novalidate>
+            <div class="ct-row">
+              <div class="ct-field" id="ctNameWrap">
+                <label for="ctName">Full name <span class="req">*</span></label>
+                <input type="text" id="ctName" name="name" placeholder="Jane Doe" autocomplete="name" aria-describedby="ctNameErr" required>
+                <p class="form-error" id="ctNameErr" role="alert"></p>
+              </div>
+
+              <div class="ct-field" id="ctEmailWrap">
+                <label for="ctEmail">Email address <span class="req">*</span></label>
+                <input type="email" id="ctEmail" name="email" placeholder="jane@example.com" autocomplete="email" aria-describedby="ctEmailErr" required>
+                <p class="form-error" id="ctEmailErr" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="ct-field ct-field--select" id="ctTopicWrap">
+              <label for="ctTopic">Topic <span class="req">*</span></label>
+              <select id="ctTopic" name="topic" aria-describedby="ctTopicErr" required>
+                <option value="" selected disabled>Select a topic</option>
+                <option>Order or delivery</option>
+                <option>Returns and exchanges</option>
+                <option>Product or sizing</option>
+                <option>Wholesale and partnerships</option>
+                <option>Something else</option>
+              </select>
+              <p class="form-error" id="ctTopicErr" role="alert"></p>
+            </div>
+
+            <div class="ct-field" id="ctMsgWrap">
+              <label for="ctMessage">Your message <span class="req">*</span></label>
+              <textarea id="ctMessage" name="message" rows="5" maxlength="400" placeholder="Tell us a little about what you need." aria-describedby="ctMsgErr ctCount" required></textarea>
+              <div class="ct-msg-foot">
+                <p class="form-error" id="ctMsgErr" role="alert"></p>
+                <span class="ct-count" id="ctCount">0 / 400</span>
+              </div>
+            </div>
+
+            <label class="ct-check">
+              <input type="checkbox" name="updates">
+              <span>Send me styling tips and new arrivals</span>
+            </label>
+
+            <div class="ct-form-actions">
+              <p class="ct-form-fine">We reply by email within one working day.</p>
+              <button type="submit" class="btn btn-dark ct-submit" id="ctSubmit">Send message</button>
+            </div>
+          </form>
+
+          <div class="ct-success" id="ctSuccess" role="status" hidden>
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M19 33l9 9 17-19"/></svg>
+            <h3>Thank you!</h3>
+            <p>Your message is on its way. A stylist will reply within one working day.</p>
+            <button type="button" class="btn btn-outline btn-sm" id="ctAgain">Send another</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 HOURS: live open status and a day-progress ring ============ -->
+    <section class="section ct-hours-sec" aria-labelledby="hoursTitle">
+      <div class="container ct-hours-grid">
+        <div class="ct-status-card" data-aos="zoom-in">
+          <svg class="ct-ring" viewBox="0 0 200 200" aria-hidden="true">
+            <circle class="ct-ring-bg" cx="100" cy="100" r="86"/>
+            <circle class="ct-ring-fg" id="ctRing" cx="100" cy="100" r="86" pathLength="100"/>
+          </svg>
+          <div class="ct-status-inner">
+            <span class="ct-status-pill" id="ctStatus"><i class="fa-solid fa-circle"></i> Checking</span>
+            <strong class="ct-status-time" id="ctNow">--:--</strong>
+            <span class="ct-status-sub" id="ctNext">Store hours update live</span>
+            <span class="ct-status-zone">New York time</span>
+          </div>
+        </div>
+
+        <div class="ct-hours-copy">
+          <p class="label" data-aos="fade-up">Store hours</p>
+          <h2 class="section-title" id="hoursTitle" data-aos="fade-up" data-aos-delay="80">Open most<br>days, <em>late</em>.</h2>
+          <ul class="ct-hours" data-aos="fade-up" data-aos-delay="160">
+            <li data-day="1"><span>Monday</span><span>10:00 AM – 9:00 PM</span></li>
+            <li data-day="2"><span>Tuesday</span><span>10:00 AM – 9:00 PM</span></li>
+            <li data-day="3"><span>Wednesday</span><span>10:00 AM – 9:00 PM</span></li>
+            <li data-day="4"><span>Thursday</span><span>10:00 AM – 9:00 PM</span></li>
+            <li data-day="5"><span>Friday</span><span>10:00 AM – 10:00 PM</span></li>
+            <li data-day="6"><span>Saturday</span><span>10:00 AM – 10:00 PM</span></li>
+            <li data-day="0"><span>Sunday</span><span>11:00 AM – 6:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 MAP: animated route to the flagship ============ -->
+    <section class="ct-map-sec" id="ct-map" aria-labelledby="mapTitle">
+      <div class="container ct-map-grid">
+        <div class="ct-map-info" data-aos="fade-right">
+          <p class="label">Find the flagship</p>
+          <h2 class="section-title" id="mapTitle">Come and try<br>it on in person.</h2>
+          <p class="ct-muted">Walk in any day during store hours. Our stylists will help you fit frames, belts and watches, with no appointment needed.</p>
+
+          <ul class="ct-info-list">
+            <li><span class="ct-info-ico"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+              <div><strong>Address</strong><span>123 Fashion Avenue, New York, NY 10001</span></div></li>
+            <li><span class="ct-info-ico"><i class="fa-solid fa-train-subway" aria-hidden="true"></i></span>
+              <div><strong>Getting here</strong><span>Five minutes from the 42nd Street station</span></div></li>
+            <li><span class="ct-info-ico"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+              <div><strong>Phone</strong><span>+1 555 123 4567</span></div></li>
+          </ul>
+
+          <div class="ct-map-actions">
+            <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=123+Fashion+Avenue+New+York+NY+10001" target="_blank" rel="noopener">Get directions <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline" href="#ct-hours">See store hours</a>
+          </div>
+        </div>
+
+        <div class="ct-map-frame" data-aos="fade-left">
+          <iframe class="ct-map-canvas" id="ctMap"
+            src="https://maps.google.com/maps?q=40.7527,-73.9772&amp;hl=en&amp;z=16&amp;output=embed"
+            title="Map showing the Lunara flagship at 123 Fashion Avenue, New York"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <noscript><p class="ct-map-fallback">Map needs JavaScript. <a href="https://www.google.com/maps/search/?api=1&amp;query=40.7527,-73.9772" target="_blank" rel="noopener">View the flagship on Google Maps</a>.</p></noscript>
+          <a class="ct-map-open" href="https://www.google.com/maps/search/?api=1&amp;query=40.7527,-73.9772" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i> Open larger map</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 FAQ: animated accordion ============ -->
+    <section class="section ct-faq-sec" aria-labelledby="faqTitle">
+      <div class="container ct-faq-grid">
+        <div class="ct-faq-head" data-aos="fade-right">
+          <p class="label">Quick answers</p>
+          <h2 class="section-title" id="faqTitle">Before you<br>write to us.</h2>
+          <p class="ct-muted">Most questions are answered below. If yours is not here, send us a message.</p>
+        </div>
+
+        <div class="ct-faq" data-aos="fade-left">
+          <details open>
+            <summary>How long does delivery take?<span class="ct-plus" aria-hidden="true"></span></summary>
+            <p>Standard delivery takes 3 to 5 working days. Express delivery arrives in 1 to 2 days in most cities.</p>
+          </details>
+          <details>
+            <summary>Can I return an item I have worn?<span class="ct-plus" aria-hidden="true"></span></summary>
+            <p>Unworn items can be returned within 30 days. Sunglasses and watches must include their original cases and tags.</p>
+          </details>
+          <details>
+            <summary>Do you offer gift wrapping?<span class="ct-plus" aria-hidden="true"></span></summary>
+            <p>Yes. Choose gift wrap at checkout or ask in the message form and we will add a handwritten card.</p>
+          </details>
+          <details>
+            <summary>How do I find my size in belts and caps?<span class="ct-plus" aria-hidden="true"></span></summary>
+            <p>Each product page has a size guide. Our stylists can also help over the phone or in store.</p>
+          </details>
+          <details>
+            <summary>Can I wholesale or collaborate with Lunara?<span class="ct-plus" aria-hidden="true"></span></summary>
+            <p>We work with selected retailers and creators. Choose Wholesale and partnerships in the form above.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 NEWSLETTER ============ -->
+    <section class="newsletter" aria-labelledby="newsletterTitle">
+      <div class="container newsletter-inner">
+        <div class="newsletter-copy" data-aos="fade-up">
+          <h2 id="newsletterTitle">A Little More Style<br>in Your Inbox.</h2>
+          <p>Subscribe for new arrivals, exclusive offers and more.</p>
+
+        <div class="newsletter-form" data-aos="fade-up" data-aos-delay="120">
+          <form id="subscribeForm" class="subscribe-form" novalidate>
+            <label for="subEmail" class="sr-only">Email address</label>
+            <div class="field">
+              <input type="email" id="subEmail" name="email" placeholder="Enter your email address" autocomplete="email" aria-describedby="subError">
+              <button type="submit" class="btn btn-gold btn-sm">Subscribe</button>
+            </div>
+            <p class="form-error" id="subError" role="alert"></p>
+            <p class="form-success" id="subSuccess" role="status"></p>
+          </form>
+
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        </div>
+
+        <div class="newsletter-media" data-aos="fade-left" data-aos-delay="160">
+          <img src="../assets/images/lunara-23.webp" alt="Lunara sunglasses and accessories on display" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER (identical on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="Lunara home">
+            <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+            <span>Lunara</span>
+          </a>
+          <p class="tagline">Style Beyond Limits</p>
+          <p class="footer-blurb">Sunglasses, belts, caps and watches, chosen to work as hard as your day.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="services.html">Sunglasses</a></li>
+            <li><a href="services.html">Belts</a></li>
+            <li><a href="services.html">Caps</a></li>
+            <li><a href="services.html">Watches</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns &amp; Exchanges</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <p class="contact-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>123 Fashion Avenue, New York, NY 10001</span></p>
+          <p class="contact-item"><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+15551234567">+1 555 123 4567</a></p>
+          <p class="contact-item"><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@lunara.com">hello@lunara.com</a></p>
+        </div>
+
+        <div class="footer-col footer-cta">
+          <p class="footer-eyebrow">Visit or subscribe</p>
+          <h3>Find your edit in person.</h3>
+          <a href="contact.html" class="footer-cta-btn">Find a showroom <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Lunara. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span aria-hidden="true">|</span>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+        <div class="payments" aria-label="Accepted payments">
+          <i class="fa-brands fa-cc-visa"></i>
+          <i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i>
+          <i class="fa-brands fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (appears after the hero) -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============ SCRIPTS (load order matters) ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

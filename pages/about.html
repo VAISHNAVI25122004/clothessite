@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/images/logo-sunglasses.png">
+  <title>Lunara | About Us</title>
+  <meta name="description" content="The story behind Lunara: how we curate sunglasses, belts, caps and watches built to be worn every day.">
+
+  <!-- Apply saved theme and direction before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('lunara-theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('lunara-dir') === 'rtl') {
+          document.documentElement.setAttribute('dir', 'rtl');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="about-page">
+
+  <!-- Page loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+    <span>Lunara</span>
+  </div>
+
+  <!-- Top scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="Lunara home">
+        <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+        <span>Lunara</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="has-dropdown">
+            <a href="index.html">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home 1</a></li>
+              <li><a href="home-2.html">Home 2</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li class="has-dropdown">
+            <a href="services.html">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="services.html#sunglasses">Sunglasses</a></li>
+              <li><a href="services.html#belts">Belts</a></li>
+              <li><a href="services.html#caps">Caps</a></li>
+              <li><a href="services.html#watches">Watches</a></li>
+              <li><a href="services.html">All Products</a></li>
+            </ul>
+          </li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a class="nav-mobile-link" href="wishlist.html"><i class="fa-regular fa-heart" aria-hidden="true"></i> Wish list <span class="badge" data-wish-count>0</span></a>
+          <a class="nav-mobile-link" href="cart.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Bag <span class="badge" data-cart-count>0</span></a>
+          <a href="services.html#sunglasses" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-btn" type="button" data-action="dir" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><span class="hi"><i class="fa-regular fa-heart" aria-hidden="true"></i></span><span class="badge" data-wish-count>0</span></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-cart-count>0</span></a>
+        <a href="services.html" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        <button class="menu-toggle icon-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 01 HERO: framed card, arch portrait and floating tiles ============ -->
+    <section class="hero ab-hero" id="top" aria-label="About introduction">
+      <div class="hero-card ab-hero-card">
+        <div class="ab-hero-copy">
+          <p class="eyebrow" data-aos="fade-up">About Lunara</p>
+          <h1 class="ab-hero-title">
+            <span class="ab-mask"><span class="ab-line">Accessories with</span></span>
+            <span class="ab-mask"><span class="ab-line accent">a point of view.</span></span>
+          </h1>
+          <p class="ab-hero-text" data-aos="fade-up" data-aos-delay="200">Since 2014 we have made sunglasses, belts, caps and watches for people who dress with intent. Every piece is chosen to work as hard as your day does.</p>
+          <div class="ab-hero-actions" data-aos="fade-up" data-aos-delay="300">
+            <a href="#story" class="btn btn-dark">Our story <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+            <a href="contact.html" class="btn btn-outline">Visit a showroom</a>
+          </div>
+          <ul class="ab-facts" data-aos="fade-up" data-aos-delay="400">
+            <li><b>2014</b><span>Founded in New York</span></li>
+            <li><b>30</b><span>Day easy returns</span></li>
+            <li><b>4.9/5</b><span>Customer rating</span></li>
+          </ul>
+        </div>
+
+        <div class="ab-hero-visual">
+          <figure class="ab-arch"><img src="../assets/images/lunara-26.webp" alt="Woman in round sunglasses holding pink tulips"></figure>
+          <figure class="ab-tile ab-tile-a"><img src="../assets/images/lunara-12.webp" alt="Watch and sunglasses arranged on a dark tray"></figure>
+          <figure class="ab-tile ab-tile-b"><img src="../assets/images/lunara-16.webp" alt="Lunara sunglasses and watch on a display"></figure>
+          <div class="ab-badge" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="abCircle" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs>
+              <text><textPath href="#abCircle">SINCE 2014 · STYLE BEYOND LIMITS · </textPath></text>
+            </svg>
+            <span>L</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 TICKER: categories on a dark band that moves with scroll speed ============ -->
+    <section class="ab-ticker" aria-label="Our categories">
+      <div class="marquee" data-marquee>
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Sunglasses</span><span class="alt"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+            <span>Belts</span><span class="alt"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+            <span>Caps</span><span class="alt"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+            <span>Watches</span><span class="alt"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Sunglasses</span><span class="alt"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+            <span>Belts</span><span class="alt"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+            <span>Caps</span><span class="alt"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+            <span>Watches</span><span class="alt"><i class="fa-solid fa-sparkles" aria-hidden="true"></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 STORY: statement lights up word by word, beside a parallax portrait ============ -->
+    <section class="section ab-story" id="story" aria-labelledby="abStoryTitle">
+      <div class="container">
+        <div class="ab-story-top">
+          <div data-aos="fade-up">
+            <p class="label">Our Story</p>
+            <h2 class="section-title" id="abStoryTitle">Built on one simple wish.</h2>
+          </div>
+          <span class="ab-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="ab-story-grid">
+          <figure class="ab-story-img" data-aos="fade-up">
+            <img data-speed="0.08" src="../assets/images/lunara-23.webp" alt="Woman in sunglasses against an orange background" loading="lazy">
+          </figure>
+          <div class="ab-story-copy">
+            <p class="ab-statement ab-words">We opened Lunara with one question. Why should the things you wear every day feel like an afterthought? Our answer is a tight edit of sunglasses, belts, caps and watches, chosen from the best houses and held to one standard: it has to look right, feel right and last.</p>
+            <ul class="ab-story-facts" data-aos="fade-up" data-aos-delay="150">
+              <li><b>2014</b><span>Founded in New York</span></li>
+              <li><b>1</b><span>Standard for every house</span></li>
+              <li><b>100%</b><span>Checked by hand</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 TIMELINE: milestones alternate sides as a gold line draws down ============ -->
+    <section class="section ab-tl-sec" aria-labelledby="abTlTitle">
+      <div class="container">
+        <div class="ab-head" data-aos="fade-up">
+          <p class="label">Our Journey</p>
+          <h2 class="section-title" id="abTlTitle">Twelve years, one line.</h2>
+        </div>
+
+        <div class="ab-tl">
+          <div class="ab-tl-fill" aria-hidden="true"></div>
+          <ol class="ab-tl-list">
+            <li class="ab-tl-item is-left">
+              <span class="ab-tl-node" aria-hidden="true"></span>
+              <article class="ab-tl-card">
+                <figure class="ab-tl-photo">
+                  <img src="../assets/images/lunara-06.webp" alt="Sunglasses on a counter" loading="lazy">
+                  <p class="ab-tl-year">2014</p>
+                  <span class="ab-tl-no" aria-hidden="true">01</span>
+                </figure>
+                <div class="ab-tl-body">
+                  <h3>The first edit</h3>
+                  <p>Twelve sunglasses and two belts, sold from a single counter in New York.</p>
+                </div>
+              </article>
+            </li>
+            <li class="ab-tl-item is-right">
+              <span class="ab-tl-node" aria-hidden="true"></span>
+              <article class="ab-tl-card">
+                <figure class="ab-tl-photo">
+                  <img src="../assets/images/lunara-19.webp" alt="A cap worn by the Lunara team" loading="lazy">
+                  <p class="ab-tl-year">2016</p>
+                  <span class="ab-tl-no" aria-hidden="true">02</span>
+                </figure>
+                <div class="ab-tl-body">
+                  <h3>Caps join the line</h3>
+                  <p>Structured caps follow after a year of customers asking for a second accessory.</p>
+                </div>
+              </article>
+            </li>
+            <li class="ab-tl-item is-left">
+              <span class="ab-tl-node" aria-hidden="true"></span>
+              <article class="ab-tl-card">
+                <figure class="ab-tl-photo">
+                  <img src="../assets/images/about-gold-watch.webp" alt="Gold dial watch on dark fabric" loading="lazy">
+                  <p class="ab-tl-year">2019</p>
+                  <span class="ab-tl-no" aria-hidden="true">03</span>
+                </figure>
+                <div class="ab-tl-body">
+                  <h3>Our own watch house</h3>
+                  <p>The Ambassador line arrives with rose-gold and steel cases and a date window at three.</p>
+                </div>
+              </article>
+            </li>
+            <li class="ab-tl-item is-right">
+              <span class="ab-tl-node" aria-hidden="true"></span>
+              <article class="ab-tl-card">
+                <figure class="ab-tl-photo">
+                  <img src="../assets/images/lunara-23.webp" alt="Lunara lookbook portrait" loading="lazy">
+                  <p class="ab-tl-year">2022</p>
+                  <span class="ab-tl-no" aria-hidden="true">04</span>
+                </figure>
+                <div class="ab-tl-body">
+                  <h3>Six partner houses</h3>
+                  <p>We bring in curated brands and hold every one of them to the same standard.</p>
+                </div>
+              </article>
+            </li>
+            <li class="ab-tl-item is-left">
+              <span class="ab-tl-node" aria-hidden="true"></span>
+              <article class="ab-tl-card">
+                <figure class="ab-tl-photo">
+                  <img src="../assets/images/lunara-22.webp" alt="Sunglasses from the current edit" loading="lazy">
+                  <p class="ab-tl-year">2026</p>
+                  <span class="ab-tl-no" aria-hidden="true">05</span>
+                </figure>
+                <div class="ab-tl-body">
+                  <h3>Lunara today</h3>
+                  <p>Online and in showrooms, with every piece checked by hand before it ships.</p>
+                </div>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 VALUES: stacked cards scale up as they rise into place ============ -->
+    <section class="section ab-values" aria-labelledby="abValTitle">
+      <div class="container ab-values-grid">
+        <div class="ab-values-side" data-aos="fade-up">
+          <p class="label">What We Stand For</p>
+          <h2 class="section-title" id="abValTitle">Four rules we never bend.</h2>
+          <p class="ab-muted">Every piece has to pass all four before it earns a place in the edit.</p>
+        </div>
+
+        <div class="ab-values-stack">
+          <article class="stack-card ab-value" style="--i: 0">
+            <div class="ab-value-text">
+              <span class="ab-value-no">01</span>
+              <h3>Considered design</h3>
+              <p>Every line is drawn to pair with the outfits you already own, not to shout over them.</p>
+            </div>
+            <div class="ab-value-img"><img src="../assets/images/lunara-05.webp" alt="Woman in oversized dark sunglasses" loading="lazy"></div>
+          </article>
+
+          <article class="stack-card ab-value" style="--i: 1">
+            <div class="ab-value-text">
+              <span class="ab-value-no">02</span>
+              <h3>Honest materials</h3>
+              <p>Full-grain leather, acetate and stainless steel, with origins we can name and show you.</p>
+            </div>
+            <div class="ab-value-img"><img src="../assets/images/lunara-18.webp" alt="Brown leather strap with a gold buckle" loading="lazy"></div>
+          </article>
+
+          <article class="stack-card ab-value" style="--i: 2">
+            <div class="ab-value-text">
+              <span class="ab-value-no">03</span>
+              <h3>Made to last</h3>
+              <p>We test for the hundredth wear, not just the first: hinges, buckles and straps included.</p>
+            </div>
+            <div class="ab-value-img"><img src="../assets/images/about-suit-watch.webp" alt="Steel watch worn with a navy suit" loading="lazy"></div>
+          </article>
+
+          <article class="stack-card ab-value" style="--i: 3">
+            <div class="ab-value-text">
+              <span class="ab-value-no">04</span>
+              <h3>Everyday ease</h3>
+              <p>Pieces that move from the office to the weekend without a second thought.</p>
+            </div>
+            <div class="ab-value-img"><img src="../assets/images/lunara-17.webp" alt="Woman walking on a city street in a long coat" loading="lazy"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 CRAFT: dark panel with a parallax photo and a zooming close-up ============ -->
+    <section class="ab-craft" aria-labelledby="abCraftTitle">
+      <div class="container ab-craft-grid">
+        <div class="ab-craft-copy">
+          <p class="label ab-light">Craft</p>
+          <h2 class="ab-craft-title" id="abCraftTitle">
+            <span class="ab-mask"><span class="ab-line">Craft, in</span></span>
+            <span class="ab-mask"><span class="ab-line accent">close-up.</span></span>
+          </h2>
+          <p class="ab-craft-text">Our pieces are small, so the details carry the whole story. We look at each one under a light box before it is packed.</p>
+          <ul class="ab-craft-list">
+            <li><i class="fa-solid fa-eye" aria-hidden="true"></i>Lenses checked by hand against a light box</li>
+            <li><i class="fa-solid fa-scissors" aria-hidden="true"></i>Straps stitched, never glued</li>
+            <li><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i>Finished by hand and polished twice</li>
+          </ul>
+        </div>
+
+        <div class="ab-craft-media">
+          <figure class="ab-craft-a"><img data-speed="0.1" src="../assets/images/lunara-12.webp" alt="Black shoes, a watch and sunglasses on display"></figure>
+          <figure class="ab-craft-b"><img data-zoom src="../assets/images/lunara-20.webp" alt="Close view of a Lunara piece"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 PROCESS: sticky photo stage swaps as each step scrolls past ============ -->
+    <section class="section ab-process" aria-labelledby="abProcTitle">
+      <div class="container ab-proc-wrap">
+        <div class="ab-proc-stage" aria-hidden="true">
+          <div class="ab-proc-frame">
+            <img class="is-on" src="../assets/images/lunara-24.webp" alt="">
+            <img src="../assets/images/lunara-12.webp" alt="">
+            <img src="../assets/images/lunara-14.webp" alt="">
+            <img src="../assets/images/lunara-29.webp" alt="">
+            <span class="ab-proc-tag">Curate</span>
+          </div>
+        </div>
+
+        <div class="ab-proc-steps">
+          <div class="ab-head" data-aos="fade-up">
+            <p class="label">How It Reaches You</p>
+            <h2 class="section-title" id="abProcTitle">From our bench to your wrist.</h2>
+          </div>
+          <ol class="ab-proc-list">
+            <li class="ab-step is-on" data-name="Curate">
+              <span class="ab-step-no" aria-hidden="true">01</span>
+              <div>
+                <h3>Curate</h3>
+                <p>Our buyers wear each piece for a month before it is listed.</p>
+              </div>
+            </li>
+            <li class="ab-step" data-name="Inspect">
+              <span class="ab-step-no" aria-hidden="true">02</span>
+              <div>
+                <h3>Inspect</h3>
+                <p>Lenses, hinges, stitching and finish are checked by hand.</p>
+              </div>
+            </li>
+            <li class="ab-step" data-name="Pack">
+              <span class="ab-step-no" aria-hidden="true">03</span>
+              <div>
+                <h3>Pack</h3>
+                <p>Every order ships in a recyclable box with a care card.</p>
+              </div>
+            </li>
+            <li class="ab-step" data-name="Stand behind it">
+              <span class="ab-step-no" aria-hidden="true">04</span>
+              <div>
+                <h3>Stand behind it</h3>
+                <p>Thirty days to return anything, and we answer questions the same day.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 FACES: tilt cards that follow the cursor and light up ============ -->
+    <section class="section ab-team" aria-labelledby="abTeamTitle">
+      <div class="container">
+        <div class="ab-team-head">
+          <div class="ab-head" data-aos="fade-up">
+            <p class="label">The Team</p>
+            <h2 class="section-title" id="abTeamTitle">The faces of the edit.</h2>
+          </div>
+          <p class="ab-muted" data-aos="fade-up" data-aos-delay="150">A small team with big opinions about everyday style. Every name below has a hand in what you see on the shelf.</p>
+        </div>
+
+        <div class="ab-team-grid">
+          <article class="ab-person">
+            <div class="ab-person-in">
+            <div class="ab-person-media"><img src="../assets/images/lunara-29.webp" alt="Woman in sunglasses leaning against a dark car" loading="lazy"></div>
+            <div class="ab-person-cap">
+              <span class="ab-role">Creative Director</span>
+              <h3>Leela Marsh</h3>
+              <p>Shapes the look of every edit and signs off each new house.</p>
+            </div>
+          </div>
+          </article>
+          <article class="ab-person">
+            <div class="ab-person-in">
+            <div class="ab-person-media"><img src="../assets/images/lunara-22.webp" alt="Man in sunglasses and a dark jacket" loading="lazy"></div>
+            <div class="ab-person-cap">
+              <span class="ab-role">Head of Sourcing</span>
+              <h3>Daniel Ortiz</h3>
+              <p>Visits the workshops and tests every material before it is approved.</p>
+            </div>
+          </div>
+          </article>
+          <article class="ab-person">
+            <div class="ab-person-in">
+            <div class="ab-person-media"><img src="../assets/images/lunara-33.webp" alt="Woman in sunglasses in a dark tailored coat" loading="lazy"></div>
+            <div class="ab-person-cap">
+              <span class="ab-role">Style Lead</span>
+              <h3>Sofia Ren</h3>
+              <p>Builds the outfit ideas and the photo stories for each season.</p>
+            </div>
+          </div>
+          </article>
+          <article class="ab-person">
+            <div class="ab-person-in">
+            <div class="ab-person-media"><img src="../assets/images/lunara-13.webp" alt="Man in a black cap and sunglasses, black and white portrait" loading="lazy"></div>
+            <div class="ab-person-cap">
+              <span class="ab-role">Watch Specialist</span>
+              <h3>Omar Haddad</h3>
+              <p>Keeps the Ambassador line accurate, from dial to date window.</p>
+            </div>
+          </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10 LOOKBOOK: five looks in a bento grid, photos drift at different speeds ============ -->
+    <section class="section ab-look" aria-labelledby="abLookTitle">
+      <div class="container">
+        <div class="ab-look-head">
+          <div data-aos="fade-up">
+            <p class="label">Lookbook</p>
+            <h2 class="section-title" id="abLookTitle">Five looks. One story.</h2>
+          </div>
+          <p class="ab-muted" data-aos="fade-up" data-aos-delay="150">Pieces from the edit, styled the way our customers actually wear them: to work, to dinner and back again.</p>
+        </div>
+
+        <div class="ab-look-grid">
+          <figure class="ab-look-tile ab-look-1"><img data-speed="0.06" src="../assets/images/lunara-09.webp" alt="Woman in sunglasses resting in a dark car" loading="lazy"><figcaption><span>Day to night</span></figcaption></figure>
+          <figure class="ab-look-tile ab-look-2"><img data-speed="0.04" src="../assets/images/lunara-02.webp" alt="Woman carrying a tan handbag on a city street" loading="lazy"><figcaption><span>City bag</span></figcaption></figure>
+          <figure class="ab-look-tile ab-look-3"><img data-speed="0.05" src="../assets/images/lunara-26.webp" alt="Woman in a white suit beside a dark column" loading="lazy"><figcaption><span>Sunday white</span></figcaption></figure>
+          <figure class="ab-look-tile ab-look-4"><img data-speed="0.07" src="../assets/images/lunara-19.webp" alt="Woman in a cap and leather jacket" loading="lazy"><figcaption><span>Cap and leather</span></figcaption></figure>
+          <figure class="ab-look-tile ab-look-5"><img data-speed="0.03" src="../assets/images/lunara-33.webp" alt="Woman in sunglasses and a long black coat" loading="lazy"><figcaption><span>Long coat</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11 PROMISE: three pledges, each with a counter and an icon ============ -->
+    <section class="section ab-promise" aria-labelledby="abPromiseTitle">
+      <div class="container">
+        <div class="ab-head" data-aos="fade-up">
+          <p class="label">Our Promise</p>
+          <h2 class="section-title" id="abPromiseTitle">Three things we always do.</h2>
+        </div>
+
+        <ul class="ab-pledges">
+          <li class="ab-pledge">
+            <span class="ab-pledge-icon" aria-hidden="true"><i class="fa-solid fa-recycle"></i></span>
+            <span class="ab-pledge-num" data-counter="100" data-suffix="%">0%</span>
+            <h3>Recyclable packaging</h3>
+            <p>Every box, bag and card is recyclable or made from recycled paper.</p>
+          </li>
+          <li class="ab-pledge">
+            <span class="ab-pledge-icon" aria-hidden="true"><i class="fa-solid fa-shield-heart"></i></span>
+            <span class="ab-pledge-num" data-counter="2" data-suffix=" years">0 years</span>
+            <h3>Warranty on every watch</h3>
+            <p>Movements and cases are covered for two years from the day you buy.</p>
+          </li>
+          <li class="ab-pledge">
+            <span class="ab-pledge-icon" aria-hidden="true"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+            <span class="ab-pledge-num" data-counter="12" data-suffix=" months">0 months</span>
+            <h3>Free repairs on belts</h3>
+            <p>Buckles, stitching and straps are fixed for free for the first twelve months.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 12 FAQ: sticky heading beside an accordion ============ -->
+    <section class="section ab-faq" aria-labelledby="abFaqTitle">
+      <div class="container ab-faq-grid">
+        <div class="ab-faq-side" data-aos="fade-up">
+          <p class="label">Questions</p>
+          <h2 class="section-title" id="abFaqTitle">Before you ask.</h2>
+          <p class="ab-muted">Cannot find your answer here? Our team replies within a day.</p>
+          <a href="contact.html" class="btn btn-outline ab-faq-btn">Ask our team <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="ab-faq-list">
+          <details class="ab-faq-item" open>
+            <summary>Do you offer free returns?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
+            <p>Yes. You have 30 days to return any unworn piece for a full refund.</p>
+          </details>
+          <details class="ab-faq-item">
+            <summary>Are the watches water resistant?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
+            <p>Ambassador watches handle splashes and daily wear. They are not made for swimming or diving.</p>
+          </details>
+          <details class="ab-faq-item">
+            <summary>Do you ship internationally?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
+            <p>We ship to most countries. Delivery times and duties are shown at checkout before you pay.</p>
+          </details>
+          <details class="ab-faq-item">
+            <summary>How do I care for a leather belt?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
+            <p>Wipe it with a dry cloth, keep it away from water and store it flat or rolled.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 13 CLOSING: light panel, a voice card and a validated sign-up ============ -->
+    <section class="section ab-closing" aria-labelledby="abVoiceTitle">
+      <div class="container">
+
+        <div class="ab-close-grid">
+          <div class="ab-close-left">
+          <div class="ab-close-head" data-aos="fade-up">
+            <p class="label">Customer Voices</p>
+            <h2 class="section-title" id="abVoiceTitle">Words from the people who wear us.</h2>
+          </div>
+          </div>
+          <div class="ab-voices">
+            <div class="ab-voice-card">
+              <figure class="ab-voice-photo" aria-hidden="true"><img src="../assets/images/lunara-06.webp" alt="" loading="lazy"></figure>
+              <div class="ab-voice-body">
+              <span class="ab-quote-mark" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></span>
+              <div class="ab-quotes">
+                <figure class="ab-quote is-on">
+                  <span class="ab-stars" role="img" aria-label="Rated 5 out of 5"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+                  <blockquote><p>&ldquo;The sunglasses fit like they were made for my face, and the belt has not loosened once.&rdquo;</p></blockquote>
+                  <figcaption><span class="ab-avatar" aria-hidden="true">PS</span><span><cite>Priya S.</cite><small>Mumbai</small></span></figcaption>
+                </figure>
+                <figure class="ab-quote" aria-hidden="true">
+                  <span class="ab-stars" role="img" aria-label="Rated 5 out of 5"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+                  <blockquote><p>&ldquo;I bought a watch as a gift and ended up keeping it. Light, beautifully finished and packed with care.&rdquo;</p></blockquote>
+                  <figcaption><span class="ab-avatar" aria-hidden="true">DO</span><span><cite>Daniel O.</cite><small>New York</small></span></figcaption>
+                </figure>
+                <figure class="ab-quote" aria-hidden="true">
+                  <span class="ab-stars" role="img" aria-label="Rated 5 out of 5"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+                  <blockquote><p>&ldquo;It feels like a small edit chosen by someone with real taste. That is rare these days.&rdquo;</p></blockquote>
+                  <figcaption><span class="ab-avatar" aria-hidden="true">SR</span><span><cite>Sofia R.</cite><small>Milan</small></span></figcaption>
+                </figure>
+              </div>
+              </div>
+            </div>
+            <div class="ab-q-dots" role="group" aria-label="Choose a customer review">
+              <button class="ab-q-dot is-on" type="button" aria-label="Review 1" aria-pressed="true"></button>
+              <button class="ab-q-dot" type="button" aria-label="Review 2" aria-pressed="false"></button>
+              <button class="ab-q-dot" type="button" aria-label="Review 3" aria-pressed="false"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER (identical on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="Lunara home">
+            <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+            <span>Lunara</span>
+          </a>
+          <p class="tagline">Style Beyond Limits</p>
+          <p class="footer-blurb">Sunglasses, belts, caps and watches, chosen to work as hard as your day.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="services.html">Sunglasses</a></li>
+            <li><a href="services.html">Belts</a></li>
+            <li><a href="services.html">Caps</a></li>
+            <li><a href="services.html">Watches</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns &amp; Exchanges</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <p class="contact-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>123 Fashion Avenue, New York, NY 10001</span></p>
+          <p class="contact-item"><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+15551234567">+1 555 123 4567</a></p>
+          <p class="contact-item"><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@lunara.com">hello@lunara.com</a></p>
+        </div>
+
+        <div class="footer-col footer-cta">
+          <p class="footer-eyebrow">Visit or subscribe</p>
+          <h3>Find your edit in person.</h3>
+          <a href="contact.html" class="footer-cta-btn">Find a showroom <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Lunara. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span aria-hidden="true">|</span>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+        <div class="payments" aria-label="Accepted payments">
+          <i class="fa-brands fa-cc-visa"></i>
+          <i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i>
+          <i class="fa-brands fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (appears after the hero) -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============ SCRIPTS (load order matters) ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

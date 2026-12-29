@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/images/logo-sunglasses.png">
+  <title>Lunara | Our Brands</title>
+  <meta name="description" content="Meet the houses behind Lunara: eyewear, belts, caps and watches, curated for everyday wear.">
+
+  <!-- Apply saved theme and direction before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('lunara-theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('lunara-dir') === 'rtl') {
+          document.documentElement.setAttribute('dir', 'rtl');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="brands-page">
+
+  <!-- Page loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+    <span>Lunara</span>
+  </div>
+
+  <!-- Top scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="Lunara home">
+        <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+        <span>Lunara</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="has-dropdown">
+            <a href="index.html">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home 1</a></li>
+              <li><a href="home-2.html">Home 2</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="services.html">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="services.html#sunglasses">Sunglasses</a></li>
+              <li><a href="services.html#belts">Belts</a></li>
+              <li><a href="services.html#caps">Caps</a></li>
+              <li><a href="services.html#watches">Watches</a></li>
+              <li><a href="services.html">All Products</a></li>
+            </ul>
+          </li>
+          <li><a href="brands.html" class="active">Brands</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a class="nav-mobile-link" href="wishlist.html"><i class="fa-regular fa-heart" aria-hidden="true"></i> Wish list <span class="badge" data-wish-count>0</span></a>
+          <a class="nav-mobile-link" href="cart.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Bag <span class="badge" data-cart-count>0</span></a>
+          <a href="services.html#sunglasses" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-btn" type="button" data-action="dir" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><span class="hi"><i class="fa-regular fa-heart" aria-hidden="true"></i></span><span class="badge" data-wish-count>0</span></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-cart-count>0</span></a>
+        <a href="services.html" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        <button class="menu-toggle icon-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 01 HERO: brand orbit ============ -->
+    <section class="hero bp-hero" id="top" aria-label="Brands introduction">
+      <p class="hc-wm" aria-hidden="true">LUNARA</p>
+
+      <div class="hero-card bp-hero-card">
+        <span class="hc-wm" aria-hidden="true">BRANDS</span>
+
+        <div class="bp-hero-copy">
+          <p class="hc-eyebrow">Our Brands</p>
+          <h1 class="hc-title">
+            <span class="bp-mask"><span class="bp-line">Houses We</span></span>
+            <span class="bp-mask"><span class="bp-line accent">Wear Daily</span></span>
+          </h1>
+          <p class="hc-lead">Six houses, one standard. Explore the brands behind our sunglasses, belts, caps and watches.</p>
+          <div class="hc-actions">
+            <a href="#directory" class="btn btn-dark">Explore brands <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+            <a href="#partner" class="btn btn-outline">Partner with us</a>
+          </div>
+          <div class="hc-proof">
+            <div class="avatars" aria-hidden="true">
+              <img src="../assets/images/lunara-10.webp" alt="">
+              <img src="../assets/images/lunara-06.webp" alt="">
+              <img src="../assets/images/lunara-07.webp" alt="">
+            </div>
+            <p><strong>12K+ happy customers</strong> rate us <i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</p>
+          </div>
+        </div>
+
+        <div class="hc-collage">
+          <figure class="hc-arch hc-a">
+            <div class="hc-float"><img src="../assets/images/lunara-14.webp" alt="Woman in a taupe blazer holding a black handbag"></div>
+          </figure>
+          <figure class="hc-arch hc-b">
+            <div class="hc-float"><img src="../assets/images/lunara-29.webp" alt="Woman in oversized dark sunglasses"></div>
+          </figure>
+          <figure class="hc-arch hc-c">
+            <div class="hc-float"><img src="../assets/images/lunara-12.webp" alt="Watch and sunglasses arranged on a dark tray"></div>
+          </figure>
+          <figure class="hc-arch hc-d">
+            <div class="hc-float"><img src="../assets/images/lunara-23.webp" alt="Woman in sunglasses on an orange background"></div>
+          </figure>
+          <figure class="hc-arch hc-e">
+            <div class="hc-float"><img src="../assets/images/lunara-22.webp" alt="Man in a black cap and sunglasses"></div>
+          </figure>
+          <div class="hc-badge" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="hcRing" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><text textLength="276" lengthAdjust="spacing"><textPath href="#hcRing">STYLE BEYOND LIMITS · LUNARA · </textPath></text></svg>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 SPOTLIGHT: pinned stage, steps change the featured house ============ -->
+    <section class="section bp-spot" id="spotlight" aria-labelledby="spotTitle">
+      <div class="container bp-spot-grid">
+        <div class="bp-spot-stage">
+          <p class="label">Featured Houses</p>
+          <div class="bp-spot-media">
+            <img class="bp-spot-img" id="spotImg" src="../assets/images/lunara-05.webp" alt="Woman in oversized dark sunglasses">
+          </div>
+          <div class="bp-spot-meta">
+            <p class="bp-spot-cat" id="spotCat">Eyewear</p>
+            <div class="bp-spot-name-wrap"><h2 class="bp-spot-name" id="spotTitle"><span id="spotName">Ray-Ban</span></h2></div>
+            <p class="bp-spot-note" id="spotNote">Iconic acetate frames with a clean, modern fit for everyday wear.</p>
+          </div>
+          <div class="bp-spot-progress" aria-hidden="true"><span id="spotBar"></span></div>
+        </div>
+
+        <ol class="bp-steps">
+          <li class="bp-step is-on" data-img="../assets/images/lunara-05.webp" data-alt="Woman in oversized dark sunglasses" data-name="Ray-Ban" data-cat="Eyewear" data-note="Iconic acetate frames with a clean, modern fit for everyday wear.">
+            <span class="bp-step-no">01</span>
+            <h3>Ray-Ban</h3>
+            <p>Acetate frames with a clean silhouette and lenses that suit bright days.</p>
+          </li>
+          <li class="bp-step" data-img="../assets/images/lunara-02.webp" data-alt="Tan handbag with a gold buckle" data-name="Gucci" data-cat="Belts &amp; Bags" data-note="Leather bags and belts with gold-tone hardware that finish an outfit.">
+            <span class="bp-step-no">02</span>
+            <h3>Gucci</h3>
+            <p>Leather bags and belts with gold-tone hardware, made to finish an outfit.</p>
+          </li>
+          <li class="bp-step" data-img="../assets/images/about-gold-watch.webp" data-alt="Ambassador 1959 watch with a rose-gold case" data-name="Ambassador" data-cat="Watches" data-note="Rose-gold cases, textured dials and a date window at three.">
+            <span class="bp-step-no">03</span>
+            <h3>Ambassador</h3>
+            <p>Our own watch line. Rose-gold cases, textured dials and a date window at three.</p>
+          </li>
+          <li class="bp-step" data-img="../assets/images/lunara-20.webp" data-alt="Woman in a black cap and leather jacket" data-name="Halden &amp; Co" data-cat="Caps" data-note="Structured caps made for a relaxed, everyday look.">
+            <span class="bp-step-no">04</span>
+            <h3>Halden &amp; Co</h3>
+            <p>Structured caps with a relaxed fit, built for sun and city days.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 03 DIRECTORY: filterable brand cards with tilt and light ============ -->
+    <section class="section bp-dir" id="directory" aria-labelledby="dirTitle">
+      <div class="container">
+        <div class="bp-dir-head">
+          <div>
+            <p class="label">The Directory</p>
+            <h2 class="section-title bp-h2" id="dirTitle"><span class="bp-mask"><span>Find Your House</span></span></h2>
+          </div>
+          <div class="bp-pills" role="group" aria-label="Filter brands by category">
+            <button class="bp-pill is-on" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="bp-pill" type="button" data-filter="sunglasses" aria-pressed="false">Sunglasses</button>
+            <button class="bp-pill" type="button" data-filter="belts" aria-pressed="false">Belts</button>
+            <button class="bp-pill" type="button" data-filter="caps" aria-pressed="false">Caps</button>
+            <button class="bp-pill" type="button" data-filter="watches" aria-pressed="false">Watches</button>
+          </div>
+        </div>
+
+        <div class="bp-grid">
+          <div class="bp-card-wrap" data-cat="sunglasses" data-aos="fade-up">
+            <article class="bp-card">
+              <div class="bp-card-media"><img data-zoom src="../assets/images/lunara-05.webp" alt="Woman in oversized dark sunglasses"></div>
+              <div class="bp-card-body">
+                <span class="bp-card-cat">Sunglasses</span>
+                <h3>Ray-Ban</h3>
+                <p>Classic frames reimagined for daily wear.</p>
+                <a href="services.html#sunglasses" class="link-arrow">View house <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+              <span class="bp-card-glow" aria-hidden="true"></span>
+            </article>
+          </div>
+          <div class="bp-card-wrap" data-cat="sunglasses" data-aos="fade-up" data-aos-delay="80">
+            <article class="bp-card">
+              <div class="bp-card-media"><img data-zoom src="../assets/images/lunara-31.webp" alt="Woman in round sunglasses with a tinted lens"></div>
+              <div class="bp-card-body">
+                <span class="bp-card-cat">Sunglasses</span>
+                <h3>Prada</h3>
+                <p>Statement lenses with a refined, tinted finish.</p>
+                <a href="services.html#sunglasses" class="link-arrow">View house <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+              <span class="bp-card-glow" aria-hidden="true"></span>
+            </article>
+          </div>
+          <div class="bp-card-wrap" data-cat="belts" data-aos="fade-up" data-aos-delay="160">
+            <article class="bp-card">
+              <div class="bp-card-media"><img data-zoom src="../assets/images/lunara-02.webp" alt="Tan handbag with a gold buckle"></div>
+              <div class="bp-card-body">
+                <span class="bp-card-cat">Belts &amp; Bags</span>
+                <h3>Gucci</h3>
+                <p>Gold-tone buckles and tan leather finishes.</p>
+                <a href="services.html#belts" class="link-arrow">View house <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+              <span class="bp-card-glow" aria-hidden="true"></span>
+            </article>
+          </div>
+          <div class="bp-card-wrap" data-cat="belts" data-aos="fade-up" data-aos-delay="240">
+            <article class="bp-card">
+              <div class="bp-card-media"><img data-zoom src="../assets/images/lunara-14.webp" alt="Leather handbags on a grey background"></div>
+              <div class="bp-card-body">
+                <span class="bp-card-cat">Belts &amp; Bags</span>
+                <h3>Norvane</h3>
+                <p>Soft, structured leather for belts and bags.</p>
+                <a href="services.html#belts" class="link-arrow">View house <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+              <span class="bp-card-glow" aria-hidden="true"></span>
+            </article>
+          </div>
+          <div class="bp-card-wrap" data-cat="caps" data-aos="fade-up" data-aos-delay="320">
+            <article class="bp-card">
+              <div class="bp-card-media"><img data-zoom src="../assets/images/lunara-20.webp" alt="Woman in a black cap and leather jacket"></div>
+              <div class="bp-card-body">
+                <span class="bp-card-cat">Caps</span>
+                <h3>Halden &amp; Co</h3>
+                <p>Relaxed silhouettes for sun and city days.</p>
+                <a href="services.html#caps" class="link-arrow">View house <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+              <span class="bp-card-glow" aria-hidden="true"></span>
+            </article>
+          </div>
+          <div class="bp-card-wrap" data-cat="watches" data-aos="fade-up" data-aos-delay="400">
+            <article class="bp-card">
+              <div class="bp-card-media"><img data-zoom src="../assets/images/about-suit-watch.webp" alt="Ambassador 1959 watch with a rose-gold case"></div>
+              <div class="bp-card-body">
+                <span class="bp-card-cat">Watches</span>
+                <h3>Ambassador</h3>
+                <p>Time-only faces in gold and steel.</p>
+                <a href="services.html#watches" class="link-arrow">View house <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+              <span class="bp-card-glow" aria-hidden="true"></span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 NUMBERS: counters and category mix bars ============ -->
+    <section class="section bp-stats" aria-label="Brands in numbers">
+      <div class="container bp-stats-grid">
+        <div class="bp-stat-list">
+          <div class="bp-stat"><strong data-counter="24">0</strong><span>Partner houses</span></div>
+          <div class="bp-stat"><strong data-counter="12">0</strong><span>Countries sourced</span></div>
+          <div class="bp-stat"><strong data-counter="480" data-suffix="+">0</strong><span>Styles in stock</span></div>
+          <div class="bp-stat"><strong data-counter="4.9" data-decimals="1">0</strong><span>Average rating</span></div>
+        </div>
+
+        <div class="bp-mix">
+          <p class="label">Brand Mix</p>
+          <div class="bp-bar"><span class="bp-bar-name">Sunglasses</span><span class="bp-bar-track"><span class="bp-bar-fill" data-bar style="--w: 42%"></span></span><span class="bp-bar-val">42%</span></div>
+          <div class="bp-bar"><span class="bp-bar-name">Watches</span><span class="bp-bar-track"><span class="bp-bar-fill" data-bar style="--w: 26%"></span></span><span class="bp-bar-val">26%</span></div>
+          <div class="bp-bar"><span class="bp-bar-name">Belts</span><span class="bp-bar-track"><span class="bp-bar-fill" data-bar style="--w: 18%"></span></span><span class="bp-bar-val">18%</span></div>
+          <div class="bp-bar"><span class="bp-bar-name">Caps</span><span class="bp-bar-track"><span class="bp-bar-fill" data-bar style="--w: 14%"></span></span><span class="bp-bar-val">14%</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 HERITAGE: horizontal timeline pinned on desktop ============ -->
+    <section class="bp-heritage-wrap" id="heritage" aria-labelledby="herTitle">
+      <div class="bp-heritage-pin">
+        <div class="container bp-heritage-head">
+          <p class="label">Heritage</p>
+          <h2 class="section-title bp-h2" id="herTitle"><span class="bp-mask"><span>Built Across Eras</span></span></h2>
+          <div class="bp-heritage-bar" aria-hidden="true"></div>
+        </div>
+        <div class="bp-heritage-track">
+          <article class="bp-mile">
+            <div class="bp-mile-media"><img src="../assets/images/about-gold-watch.webp" alt="Ambassador 1863 vintage watch"></div>
+            <span class="bp-mile-year">1863</span>
+            <h3>The first atelier</h3>
+            <p>Hand-finished frames and leather goods begin in a small workshop.</p>
+          </article>
+          <article class="bp-mile">
+            <div class="bp-mile-media"><img src="../assets/images/lunara-21.webp" alt="Ambassador 1921 watch"></div>
+            <span class="bp-mile-year">1921</span>
+            <h3>Pocket to wrist</h3>
+            <p>Watches move from the pocket to the wrist, with a slimmer case.</p>
+          </article>
+          <article class="bp-mile">
+            <div class="bp-mile-media"><img src="../assets/images/about-suit-watch.webp" alt="Ambassador 1959 watch"></div>
+            <span class="bp-mile-year">1959</span>
+            <h3>The rose-gold era</h3>
+            <p>The Ambassador 1959 sets the look we still build on today.</p>
+          </article>
+          <article class="bp-mile">
+            <div class="bp-mile-media"><img src="../assets/images/lunara-04.webp" alt="Woman holding a tan handbag in a striped jacket"></div>
+            <span class="bp-mile-year">Today</span>
+            <h3>One curated store</h3>
+            <p>Six houses, one store, and a standard that stays the same season to season.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 MOSAIC: asymmetric photo grid with parallax ============ -->
+    <section class="section bp-mosaic" aria-labelledby="mosTitle">
+      <div class="container">
+        <div class="bp-mosaic-head">
+          <div>
+            <p class="label">Wear the House</p>
+            <h2 class="section-title bp-h2" id="mosTitle"><span class="bp-mask"><span>Everyday, Head to Toe</span></span></h2>
+          </div>
+          <a href="services.html" class="btn btn-dark">Shop the look <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="bp-mosaic-grid">
+          <figure class="bp-tile bp-tile-a">
+            <img data-speed="0.08" src="../assets/images/lunara-02.webp" alt="Woman with a tan handbag on a city street">
+            <figcaption><span>Tan handbag</span></figcaption>
+          </figure>
+          <figure class="bp-tile bp-tile-b">
+            <img data-speed="0.06" src="../assets/images/lunara-31.webp" alt="Woman in round sunglasses with a tinted lens">
+            <figcaption><span>Round tinted lenses</span></figcaption>
+          </figure>
+          <figure class="bp-tile bp-tile-c">
+            <img data-speed="0.06" src="../assets/images/lunara-12.webp" alt="Black shoes, watch and sunglasses on display">
+            <figcaption><span>Watch and shoes</span></figcaption>
+          </figure>
+          <figure class="bp-tile bp-tile-d">
+            <img data-speed="0.08" src="../assets/images/lunara-web (3).webp" alt="Leather handbags on a grey background">
+            <figcaption><span>Leather bags</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 BUILD THE LOOK: pieces fly in from the corners as you scroll ============ -->
+    <section class="bp-build" id="build" aria-labelledby="buildTitle">
+      <div class="container bp-build-grid">
+        <div class="bp-build-copy">
+          <p class="label">Build the Look</p>
+          <h2 class="section-title bp-h2" id="buildTitle"><span class="bp-mask"><span>Assembled, Piece by Piece</span></span></h2>
+          <p class="bp-build-text">Scroll to dress the look. Each house brings one piece to the outfit.</p>
+          <ol class="bp-build-list">
+            <li><span>01</span>Sunglasses <em>Ray-Ban</em></li>
+            <li><span>02</span>Handbag <em>Gucci</em></li>
+            <li><span>03</span>Watch <em>Ambassador</em></li>
+            <li><span>04</span>Cap <em>Halden &amp; Co</em></li>
+          </ol>
+        </div>
+
+        <div class="bp-build-stage">
+          <div class="bp-build-look">
+            <div class="bp-build-base"><img src="../assets/images/lunara-web (6).webp" alt="Woman holding a tan handbag in a striped jacket"></div>
+            <figure class="bp-piece bp-piece-1"><img src="../assets/images/lunara-05.webp" alt="Oversized dark sunglasses"><figcaption>Ray-Ban</figcaption></figure>
+            <figure class="bp-piece bp-piece-2"><img src="../assets/images/lunara-web (7).webp" alt="Tan handbag with a gold buckle"><figcaption>Gucci</figcaption></figure>
+            <figure class="bp-piece bp-piece-3"><img src="../assets/images/lunara-web (8).webp" alt="Ambassador 1959 watch"><figcaption>Ambassador</figcaption></figure>
+            <figure class="bp-piece bp-piece-4"><img src="../assets/images/lunara-web (9).webp" alt="Woman in a black cap and leather jacket"><figcaption>Halden &amp; Co</figcaption></figure>
+            <div class="bp-build-done"><i class="fa-solid fa-check" aria-hidden="true"></i> Look complete</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 BRAND STORY: words light up as you scroll ============ -->
+
+    <!-- ============ 09 FLIP GALLERY: cards flip to reveal each house ============ -->
+    <section class="section bp-flip-sec" id="flip" aria-labelledby="flipTitle">
+      <div class="container">
+        <div class="bp-dir-head">
+          <div>
+            <p class="label">Collection Cards</p>
+            <h2 class="section-title bp-h2" id="flipTitle"><span class="bp-mask"><span>Flip to Meet the House</span></span></h2>
+          </div>
+          <p class="bp-flip-hint"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Hover or tap a card to flip it</p>
+        </div>
+
+        <div class="bp-flip-grid">
+          <div class="bp-flip-wrap">
+            <div class="bp-flip" role="button" tabindex="0" aria-pressed="false" aria-label="Flip card: Prada">
+              <div class="bp-flip-inner">
+                <div class="bp-flip-face bp-flip-front"><img src="../assets/images/lunara-31.webp" alt="Woman in round sunglasses with a tinted lens"><span class="bp-flip-name">Prada</span></div>
+                <div class="bp-flip-face bp-flip-back"><span class="bp-card-cat">Eyewear</span><strong>Prada</strong><span>Statement lenses with a refined, tinted finish.</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="bp-flip-wrap">
+            <div class="bp-flip" role="button" tabindex="0" aria-pressed="false" aria-label="Flip card: Norvane">
+              <div class="bp-flip-inner">
+                <div class="bp-flip-face bp-flip-front"><img src="../assets/images/lunara-14.webp" alt="Leather handbags on a grey background"><span class="bp-flip-name">Norvane</span></div>
+                <div class="bp-flip-face bp-flip-back"><span class="bp-card-cat">Belts &amp; Bags</span><strong>Norvane</strong><span>Soft, structured leather for belts and bags.</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="bp-flip-wrap">
+            <div class="bp-flip" role="button" tabindex="0" aria-pressed="false" aria-label="Flip card: Ambassador">
+              <div class="bp-flip-inner">
+                <div class="bp-flip-face bp-flip-front"><img src="../assets/images/ambassador-1921.webp" alt="Ambassador 1921 watch"><span class="bp-flip-name">Ambassador</span></div>
+                <div class="bp-flip-face bp-flip-back"><span class="bp-card-cat">Watches</span><strong>Ambassador</strong><span>Our own watch line, with a silver dial and a date window at three.</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="bp-flip-wrap">
+            <div class="bp-flip" role="button" tabindex="0" aria-pressed="false" aria-label="Flip card: Halden and Co">
+              <div class="bp-flip-inner">
+                <div class="bp-flip-face bp-flip-front"><img src="../assets/images/lunara-20.webp" alt="Woman in a black cap and leather jacket"><span class="bp-flip-name">Halden &amp; Co</span></div>
+                <div class="bp-flip-face bp-flip-back"><span class="bp-card-cat">Caps</span><strong>Halden &amp; Co</strong><span>Relaxed silhouettes for sun and city days.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10 VOICES: partner quotes that rotate on a timed bar ============ -->
+    <section class="bp-voices" aria-label="Partner voices">
+      <div class="container bp-voices-grid">
+        <p class="label">Partner Voices</p>
+        <div class="bp-quotes" id="bpQuotes" aria-live="polite">
+          <figure class="bp-quote is-on">
+            <i class="fa-solid fa-quote-left" aria-hidden="true"></i>
+            <blockquote><p>Lunara's houses feel curated, not crowded. Every brand here earns its place on the shelf.</p></blockquote>
+            <figcaption><strong>Mara Ellis</strong> Buyer, Norvane</figcaption>
+          </figure>
+          <figure class="bp-quote">
+            <i class="fa-solid fa-quote-left" aria-hidden="true"></i>
+            <blockquote><p>What lands on the shelf matches what we ship. That consistency is rare in this category.</p></blockquote>
+            <figcaption><strong>Jon Ferris</strong> Owner, Halden &amp; Co</figcaption>
+          </figure>
+          <figure class="bp-quote">
+            <i class="fa-solid fa-quote-left" aria-hidden="true"></i>
+            <blockquote><p>Customers now ask for the watch line first. The story on this page is what sells it.</p></blockquote>
+            <figcaption><strong>Priya Nair</strong> Retail Lead, Ambassador</figcaption>
+          </figure>
+        </div>
+        <div class="bp-quote-nav">
+          <div class="bp-quote-dots" role="tablist" aria-label="Choose a quote">
+            <button type="button" class="is-on" aria-label="Quote 1" aria-selected="true" data-q="0"></button>
+            <button type="button" aria-label="Quote 2" aria-selected="false" data-q="1"></button>
+            <button type="button" aria-label="Quote 3" aria-selected="false" data-q="2"></button>
+          </div>
+          <span class="bp-quote-bar" aria-hidden="true"><span id="bpQuoteBar"></span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11 PARTNER: dark panel with magnetic CTA and validated form ============ -->
+    <section class="section bp-partner" id="partner" aria-labelledby="partnerTitle">
+      <div class="container bp-partner-grid">
+        <div class="bp-partner-copy">
+          <p class="label">Partner With Us</p>
+          <h2 class="section-title bp-h2" id="partnerTitle"><span class="bp-mask"><span>Bring Your House to Lunara</span></span></h2>
+          <p class="bp-partner-text">Share your collection and we will get back to you within a week with next steps.</p>
+          <ul class="bp-perks">
+            <li><i class="fa-solid fa-store" aria-hidden="true"></i><span>Shelf space across every category</span></li>
+            <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Monthly sales reports and insights</span></li>
+            <li><i class="fa-solid fa-truck-fast" aria-hidden="true"></i><span>Shared shipping and returns</span></li>
+          </ul>
+        </div>
+
+        <form class="bp-form" id="partnerForm" novalidate>
+          <div class="bp-field">
+            <label for="pBrand">House name</label>
+            <input type="text" id="pBrand" name="brand" autocomplete="organization" aria-describedby="pBrandError">
+            <p class="form-error" id="pBrandError" role="alert"></p>
+          </div>
+          <div class="bp-field">
+            <label for="pEmail">Work email</label>
+            <input type="email" id="pEmail" name="email" autocomplete="email" aria-describedby="pEmailError">
+            <p class="form-error" id="pEmailError" role="alert"></p>
+          </div>
+          <button type="submit" class="btn btn-gold bp-magnet">Send request <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          <p class="form-success" id="pSuccess" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ 12 NEWSLETTER ============ -->
+    <section class="newsletter" aria-labelledby="newsletterTitle">
+      <div class="newsletter-grid">
+        <div class="newsletter-media">
+          <img src="../assets/images/lunara-23.webp" alt="Woman in sunglasses on an orange background" loading="lazy">
+        </div>
+
+        <div class="newsletter-copy" data-aos="fade-up">
+          <h2 id="newsletterTitle">A Little More Style<br>in Your Inbox.</h2>
+          <p>Subscribe for new arrivals, exclusive offers and more.</p>
+        </div>
+
+        <div class="newsletter-form" data-aos="fade-up" data-aos-delay="120">
+          <form id="subscribeForm" class="subscribe-form" novalidate>
+            <label for="subEmail" class="sr-only">Email address</label>
+            <div class="field">
+              <input type="email" id="subEmail" name="email" placeholder="Enter your email address" autocomplete="email" aria-describedby="subError">
+              <button type="submit" class="btn btn-gold btn-sm">Subscribe</button>
+            </div>
+            <p class="form-error" id="subError" role="alert"></p>
+            <p class="form-success" id="subSuccess" role="status"></p>
+          </form>
+
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER (identical on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="Lunara home">
+            <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+            <span>Lunara</span>
+          </a>
+          <p class="tagline">Style Beyond Limits</p>
+          <p class="footer-blurb">Sunglasses, belts, caps and watches, chosen to work as hard as your day.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="services.html">Sunglasses</a></li>
+            <li><a href="services.html">Belts</a></li>
+            <li><a href="services.html">Caps</a></li>
+            <li><a href="services.html">Watches</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns &amp; Exchanges</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <p class="contact-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>123 Fashion Avenue, New York, NY 10001</span></p>
+          <p class="contact-item"><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+15551234567">+1 555 123 4567</a></p>
+          <p class="contact-item"><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@lunara.com">hello@lunara.com</a></p>
+        </div>
+
+        <div class="footer-col footer-cta">
+          <p class="footer-eyebrow">Visit or subscribe</p>
+          <h3>Find your edit in person.</h3>
+          <a href="contact.html" class="footer-cta-btn">Find a showroom <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Lunara. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span aria-hidden="true">|</span>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+        <div class="payments" aria-label="Accepted payments">
+          <i class="fa-brands fa-cc-visa"></i>
+          <i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i>
+          <i class="fa-brands fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (appears after the hero) -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============ SCRIPTS (load order matters) ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

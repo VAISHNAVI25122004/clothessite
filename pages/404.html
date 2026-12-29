@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/images/logo-sunglasses.png">
+  <title>Lunara | Page Not Found</title>
+  <meta name="description" content="This page could not be found. Search Lunara or head back to the home page.">
+
+  <!-- Apply saved theme and direction before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('lunara-theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('lunara-dir') === 'rtl') {
+          document.documentElement.setAttribute('dir', 'rtl');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="notfound-page">
+
+  <!-- Page loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+    <span>Lunara</span>
+  </div>
+
+  <!-- Top scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="Lunara home">
+        <img class="logo-img" src="../assets/images/logo-sunglasses.png" alt="" aria-hidden="true">
+        <span>Lunara</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="has-dropdown">
+            <a href="index.html">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home 1</a></li>
+              <li><a href="home-2.html">Home 2</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="services.html">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="services.html#sunglasses">Sunglasses</a></li>
+              <li><a href="services.html#belts">Belts</a></li>
+              <li><a href="services.html#caps">Caps</a></li>
+              <li><a href="services.html#watches">Watches</a></li>
+              <li><a href="services.html#top">All Products</a></li>
+            </ul>
+          </li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <a class="nav-mobile-link" href="wishlist.html"><i class="fa-regular fa-heart" aria-hidden="true"></i> Wish list <span class="badge" data-wish-count>0</span></a>
+          <a class="nav-mobile-link" href="cart.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Bag <span class="badge" data-cart-count>0</span></a>
+          <a href="services.html#sunglasses" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-btn" type="button" data-action="dir" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><span class="hi"><i class="fa-regular fa-heart" aria-hidden="true"></i></span><span class="badge" data-wish-count>0</span></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-cart-count>0</span></a>
+        <a href="services.html#sunglasses" class="btn btn-light btn-sm nav-cta">Shop Now</a>
+        <button class="menu-toggle icon-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 404: one screen with outlined digits, a floating photo stage, a search and a marquee ============ -->
+    <section class="nf" aria-labelledby="nfTitle">
+      <div class="nf-bg" aria-hidden="true">
+        <span class="nf-orb nf-orb-a"></span>
+        <span class="nf-orb nf-orb-b"></span>
+      </div>
+
+      <div class="container nf-grid">
+        <div class="nf-copy">
+          <p class="eyebrow nf-eyebrow">Error 404</p>
+          <h1 class="nf-title" id="nfTitle">
+            <span class="nf-mask"><span class="nf-line">This look got</span></span>
+            <span class="nf-mask"><span class="nf-line accent">lost in the edit.</span></span>
+          </h1>
+          <p class="nf-text">The page you were looking for has moved or never existed. Search for what you need, or pick up from one of the shortcuts below.</p>
+
+          <form class="nf-search" id="nfSearch" novalidate>
+            <label for="nfQuery" class="sr-only">Search Lunara</label>
+            <div class="field">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input type="search" id="nfQuery" name="q" placeholder="Search the edit" autocomplete="off" aria-describedby="nfError">
+              <button type="submit" class="btn btn-dark btn-sm">Search</button>
+            </div>
+            <p class="form-error" id="nfError" role="alert"></p>
+            <p class="form-success" id="nfNote" role="status"></p>
+          </form>
+
+          <ul class="nf-chips">
+            <li><a href="services.html#sunglasses">Sunglasses</a></li>
+            <li><a href="services.html#belts">Belts</a></li>
+            <li><a href="services.html#caps">Caps</a></li>
+            <li><a href="services.html#watches">Watches</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+
+          <div class="nf-actions">
+            <a href="index.html" class="btn btn-dark">Back to home <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="services.html" class="btn btn-outline">Browse products</a>
+          </div>
+        </div>
+
+        <div class="nf-visual" aria-hidden="true">
+          <div class="nf-digits"><span>4</span><span>0</span><span>4</span></div>
+          <figure class="nf-arch"><img src="../assets/images/lunara-16.webp" alt=""></figure>
+          <figure class="nf-round"><img src="../assets/images/ambassador-1863.webp" alt=""></figure>
+          <figure class="nf-strip"><img src="../assets/images/lunara-22.webp" alt=""></figure>
+          <div class="nf-badge">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="nfCircle" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs>
+              <text><textPath href="#nfCircle">LOST IN THE EDIT · PAGE NOT FOUND · </textPath></text>
+            </svg>
+            <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="nf-marquee" aria-hidden="true">
+        <div class="nf-track">
+          <div class="nf-group"><span>Lost</span><i class="fa-solid fa-sparkles" aria-hidden="true"></i><span>Found</span><i class="fa-solid fa-sparkles" aria-hidden="true"></i><span>Lost</span><i class="fa-solid fa-sparkles" aria-hidden="true"></i><span>Found</span><i class="fa-solid fa-sparkles" aria-hidden="true"></i></div>
+          <div class="nf-group"><span>Lost</span><i class="fa-solid fa-sparkles" aria-hidden="true"></i><span>Found</span><i class="fa-solid fa-sparkles" aria-hidden="true"></i><span>Lost</span><i class="fa-solid fa-sparkles" aria-hidden="true"></i><span>Found</span><i class="fa-solid fa-sparkles" aria-hidden="true"></i></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
